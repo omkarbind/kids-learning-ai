@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/drawable_icon_app.png.flat",
+        "source": "com.kids.learningai.app-main-70:/drawable/icon_app.png"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.kids.learningai.app-main-70:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.kids.learningai.app-merged_res-68:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.kids.learningai.app-main-70:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    }
+]
